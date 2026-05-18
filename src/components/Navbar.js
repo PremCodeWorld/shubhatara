@@ -48,7 +48,7 @@ export default function Navbar() {
           <div className="main-navLeft flexbox">
             <div className="navLogo imgProp"></div>
             <div className="navText">
-              <h1 className='font-extrabold text-red-500 text-2xl' >SHUBATARA</h1>
+              <h1 className='font-extrabold text-red-500 text-2xl' >SHUBHATARA</h1>
             <h3 className="font-bold text-indigo-600" >SEC.BRGD.SCHOOL</h3>
             <h5 className='semibold'>JANAKPURDHAM-7</h5>
             </div>
